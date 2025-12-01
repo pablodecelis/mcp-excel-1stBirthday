@@ -323,7 +323,7 @@ demo.launch(mcp_server=True)
 | Recurso | Enlace |
 |---------|--------|
 | 📦 **Hugging Face Space** | https://huggingface.co/spaces/MCP-1st-Birthday/excel-mcp-server |
-| 💻 **Repositorio GitHub** | [PENDIENTE] |
+| 💻 **Repositorio GitHub** | https://github.com/pablodecelis/mcp-excel-1stBirthday.git |
 | 📹 **Video Demo (3:16 min)** | https://www.linkedin.com/posts/pablo-de-celis-010b80329_mcphackathon-gradio-ai-activity-7400678272986148864-H6PZ |
 
 ---
