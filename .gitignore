@@ -1,0 +1,14 @@
+# IDE
+.idea/
+
+# Gradio cache
+.gradio/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Excel temporales
+~$*.xlsx
